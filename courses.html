@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses – LearnKaro | Browse Expert-Led Online Courses</title>
+  <meta name="description" content="Browse 200+ expert-led courses in Web Development, Data Science, AI, UI/UX Design, Cloud Computing & more. Learn at your own pace with LearnKaro.">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">📚</div>
+        <span>LearnKaro</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-search" aria-label="Search">🔍</button>
+        <a href="index.html#" class="btn btn-ghost btn-sm" id="loginBtn">Log In</a>
+        <a href="index.html#" class="btn btn-primary btn-sm" id="signupBtn">Sign Up Free</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Explore Our <span class="gradient-text">Courses</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Courses</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Catalog -->
+  <section class="section">
+    <div class="container">
+      <!-- Filters -->
+      <div class="filters-bar animate-on-scroll">
+        <button class="filter-btn active" data-filter="all">All Courses</button>
+        <button class="filter-btn" data-filter="webdev">Web Dev</button>
+        <button class="filter-btn" data-filter="datascience">Data Science</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="marketing">Marketing</button>
+        <div class="filter-search">
+          <input type="text" placeholder="🔍 Search courses..." id="courseSearch">
+        </div>
+      </div>
+
+      <!-- Course Grid -->
+      <div class="courses-grid" id="coursesGrid">
+        <!-- Course 1 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-1" data-category="webdev">
+          <div class="course-card-image">
+            <img src="images/course-webdev.png" alt="Full-Stack Web Development">
+            <span class="course-card-badge bestseller">Bestseller</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 42 Lectures</span><span>⏱ 38 Hours</span><span>📊 Advanced</span>
+            </div>
+            <h3>Full-Stack Web Development with React & Node.js</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gradient-primary);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">AK</div>
+              Amit Kumar
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★★</span> 4.9</div>
+              <div class="course-card-price">₹499 <span class="original">₹4,999</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Course 2 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-2" data-category="datascience">
+          <div class="course-card-image">
+            <img src="images/course-datascience.png" alt="Data Science Bootcamp">
+            <span class="course-card-badge">Popular</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 56 Lectures</span><span>⏱ 45 Hours</span><span>📊 Intermediate</span>
+            </div>
+            <h3>Data Science & Machine Learning Complete Bootcamp</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gradient-accent);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">PS</div>
+              Priya Sharma
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★★</span> 4.8</div>
+              <div class="course-card-price">₹599 <span class="original">₹5,999</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Course 3 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-3" data-category="design">
+          <div class="course-card-image">
+            <img src="images/course-uiux.png" alt="UI/UX Design">
+            <span class="course-card-badge">New</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 34 Lectures</span><span>⏱ 28 Hours</span><span>📊 Beginner</span>
+            </div>
+            <h3>UI/UX Design Masterclass – From Zero to Pro</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#EC4899,#8B5CF6);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">RV</div>
+              Rahul Verma
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★☆</span> 4.7</div>
+              <div class="course-card-price">₹399 <span class="original">₹3,999</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Course 4 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-4" data-category="marketing">
+          <div class="course-card-image">
+            <img src="images/course-marketing.png" alt="Digital Marketing">
+            <span class="course-card-badge">Trending</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 38 Lectures</span><span>⏱ 30 Hours</span><span>📊 Beginner</span>
+            </div>
+            <h3>Digital Marketing & SEO Mastery – Grow Any Business</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#F97316,#EF4444);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">SK</div>
+              Sunita Kapoor
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★★</span> 4.8</div>
+              <div class="course-card-price">₹349 <span class="original">₹3,499</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Course 5 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-5" data-category="cloud">
+          <div class="course-card-image">
+            <img src="images/course-cloud.png" alt="Cloud & DevOps">
+            <span class="course-card-badge">Hot</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 48 Lectures</span><span>⏱ 40 Hours</span><span>📊 Advanced</span>
+            </div>
+            <h3>Cloud Computing & DevOps with AWS – Complete Guide</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#06B6D4,#3B82F6);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">VR</div>
+              Vikram Rao
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★★</span> 4.9</div>
+              <div class="course-card-price">₹699 <span class="original">₹6,999</span></div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Course 6 -->
+        <a href="course-detail.html" class="course-card glass-card animate-on-scroll stagger-6" data-category="mobile">
+          <div class="course-card-image">
+            <img src="images/course-mobile.png" alt="Mobile App Development">
+            <span class="course-card-badge">Popular</span>
+          </div>
+          <div class="course-card-body">
+            <div class="course-card-meta">
+              <span>📹 40 Lectures</span><span>⏱ 35 Hours</span><span>📊 Intermediate</span>
+            </div>
+            <h3>Mobile App Development with Flutter & Dart</h3>
+            <div class="course-card-instructor">
+              <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#10B981,#3B82F6);display:flex;align-items:center;justify-content:center;font-size:0.7rem;">DM</div>
+              Deepak Mehta
+            </div>
+            <div class="course-card-footer">
+              <div class="course-card-rating"><span class="stars">★★★★☆</span> 4.6</div>
+              <div class="course-card-price">₹449 <span class="original">₹4,499</span></div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><div class="logo-icon">📚</div><span>LearnKaro</span></a>
+          <p>Empowering India's next generation of tech professionals with world-class online education.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link">𝕏</a>
+            <a href="#" class="footer-social-link">in</a>
+            <a href="#" class="footer-social-link">▶</a>
+            <a href="#" class="footer-social-link">📷</a>
+          </div>
+        </div>
+        <div class="footer-column"><h4>Platform</h4><a href="courses.html">All Courses</a><a href="#">Learning Paths</a><a href="#">Pricing</a><a href="#">Certificates</a></div>
+        <div class="footer-column"><h4>Resources</h4><a href="blog.html">Blog</a><a href="#">Community</a><a href="#">Webinars</a><a href="#">Career Guide</a></div>
+        <div class="footer-column"><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="#">Careers</a><a href="#">Partners</a></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 LearnKaro. Made with ❤️ in India.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" type="module"></script>
+</body>
+</html>

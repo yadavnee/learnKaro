@@ -1,0 +1,14 @@
+{
+  "name": "learnkaro",
+  "private": true,
+  "version": "1.0.0",
+  "description": "LearnKaro – India's Premier Online Learning Platform",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
