@@ -649,34 +649,32 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--space-lg);
-  padding: var(--space-2xl);
+  gap: var(--space-md);
+  padding: 5.5rem var(--space-2xl);
 }
 
 .hero-floating-card {
   position: absolute;
   z-index: 10;
-  background: rgba(27, 29, 36, 0.9);
+  background: rgba(27, 29, 36, 0.94);
   backdrop-filter: blur(16px);
   border: 1.5px solid var(--color-glass-border);
   border-radius: var(--radius-md);
-  padding: var(--space-md) var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
   display: flex;
   align-items: center;
   gap: var(--space-md);
-  animation: float 4s ease-in-out infinite;
-}
-
-.hero-floating-card:nth-child(1) {
-  top: 10%;
-  right: -30px;
-  animation-delay: 0s;
+  pointer-events: none;
 }
 
 .hero-floating-card:nth-child(2) {
-  bottom: 15%;
-  left: -30px;
-  animation-delay: 1.5s;
+  top: 16px;
+  right: -12px;
+}
+
+.hero-floating-card:nth-child(3) {
+  bottom: 16px;
+  left: -12px;
 }
 
 .hero-floating-card .card-icon {
@@ -1004,9 +1002,10 @@ h1, h2, h3, h4, h5, h6 {
   height: 200%;
   background: conic-gradient(from 180deg, transparent, rgba(1, 184, 170, 0.1), transparent);
   animation: borderRotate 10s linear infinite;
+  pointer-events: none;
 }
 
-.cta-box > * { position: relative; z-index: 1; }
+.cta-box > * { position: relative; z-index: 2; }
 
 .cta-box h2 {
   font-size: var(--fs-h1);
